@@ -1,15 +1,15 @@
 class Wick < Formula
   desc "Browser-grade web access for AI agents"
   homepage "https://getwick.dev"
-  version "0.13.4"
+  version "0.13.5"
   license "MIT"
 
   depends_on "yt-dlp" => :recommended
 
   on_macos do
     on_arm do
-      url "https://github.com/wickproject/wick/releases/download/v0.13.4/wick-darwin-arm64.tar.gz"
-      sha256 "9ab84dcf33c8cb2a33d3d3909856f29a073a95696025eac2664e4c44dd6cff8e"
+      url "https://github.com/wickproject/wick/releases/download/v0.13.5/wick-darwin-arm64.tar.gz"
+      sha256 "ab16239ac4ed8305fb3ed00a6484ce1203c61d2051572379a1af4e5d4a4ba0e0"
     end
   end
 
