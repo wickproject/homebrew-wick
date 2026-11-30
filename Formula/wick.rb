@@ -9,7 +9,7 @@ class Wick < Formula
   on_macos do
     on_arm do
       url "https://github.com/wickproject/wick/releases/download/v0.13.12/wick-darwin-arm64.tar.gz"
-      sha256 "d453ef38ea6391f15dfd7f4f29ae5661428aa8bcaf6b1e6131483d4245a769c4"
+      sha256 "72d1b8be1f185d145f5c33f502aed7e3ea0d736d95b60683dc4f07e8e68f87ab"
     end
   end
 
